@@ -1,0 +1,11 @@
+{
+  "game": "Terrace of Seasons",
+  "canvas": "1280x720",
+  "shots": [
+    { "name": "start", "url": "?shot=start", "description": "Title card over a lush spring terrace with crops at every stage and a gardener holding a watering can." },
+    { "name": "play", "url": "?shot=play", "description": "Summer watering in action with moisture meters, companion badges, market orders and a filled inventory." },
+    { "name": "summer", "url": "?shot=summer", "description": "Ripe summer harvest moment with coins and order cards." },
+    { "name": "winter", "url": "?shot=winter", "description": "Snowy winter palette, ripe frost peas, snow caps and the winter calendar." },
+    { "name": "end", "url": "?shot=end", "description": "Year-end garden report over the finished terrace." }
+  ]
+}
